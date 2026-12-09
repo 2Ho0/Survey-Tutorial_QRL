@@ -94,3 +94,7 @@ cd case_study
 python -I -X utf8 hqmarl_noise.py --out results     # about 70 s (20 processes)
 python check_pennylane_noise.py
 ```
+
+## License
+
+The code and the result files are released under the MIT License (see `LICENSE`).
