@@ -1,0 +1,19 @@
+{
+ "pennylane": "0.45.1",
+ "n_random_angle_sets": 50,
+ "ea_v1.0": {
+  "state_max_abs_err": 0.0,
+  "probs_max_abs_err": 2.7755575615628914e-16,
+  "param_shift_max_abs_err": 2.0816681711721685e-16
+ },
+ "ea_v0.6": {
+  "state_max_abs_err": 5.551115123125783e-17,
+  "probs_max_abs_err": 2.220446049250313e-16,
+  "param_shift_max_abs_err": 1.3877787807814457e-16
+ },
+ "qa": {
+  "probs_max_abs_err": 3.3306690738754696e-16,
+  "param_shift_max_abs_err": 2.7755575615628914e-16
+ },
+ "max_abs_err_overall": 3.3306690738754696e-16
+}

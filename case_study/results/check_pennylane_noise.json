@@ -1,0 +1,10 @@
+{
+ "pennylane": "0.45.1",
+ "numpy": "2.5.1",
+ "device": "default.mixed",
+ "n_random_points": 400,
+ "convention": "DepolarizingChannel(3p/4), BitFlip(e), applied after RY",
+ "max_abs_err_werner_v_random": 3.0142555118573e-14,
+ "max_abs_err_product": 5.706546346573305e-14,
+ "max_abs_err_overall": 5.706546346573305e-14
+}

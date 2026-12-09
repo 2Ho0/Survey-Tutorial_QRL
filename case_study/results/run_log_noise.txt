@@ -1,0 +1,52 @@
+=== Experiment 6 (actor-circuit noise) started 2026-12-07 16:12:41 ===
+convention: Depolarizing after each local RY: rho -> (1-p) rho + p I/2 per qubit (Bloch shrink 1-p); PennyLane DepolarizingChannel(p_PL) with p_PL = 3p/4. Readout: each action bit flips with probability e. Noise only in actor circuits at execution (rollout, gradient circuits, and the evaluated win probability).
+classical_value=0.75 quantum_value=0.8535533905932655
+v_eff check: max abs diff over 2000 random (angles, input pair, v, p, e) = 2.220e-16
+thresholds: {'veff_star': np.float64(0.707106781186564), 'p_star_closed_form': np.float64(0.15910358474627562), 'p_star_numeric': 0.159103584746431, 'e_star_closed_form': np.float64(0.07955179237313781), 'e_star_numeric': 0.0795517923732155}
+p0.00_e0.00 {'v_eff': 1.0, 'EA': np.float64(0.8535533905932655), 'EA_numeric_check': 0.8535533905932693, 'QA': 0.7499999999999327}
+p0.05_e0.00 {'v_eff': 0.9025, 'EA': np.float64(0.8190819350104221), 'EA_numeric_check': 0.819081935010401, 'QA': 0.7256249999998733}
+p0.10_e0.00 {'v_eff': 0.81, 'EA': np.float64(0.7863782463805451), 'EA_numeric_check': 0.7863782463796747, 'QA': 0.7024999999998593}
+p0.15_e0.00 {'v_eff': 0.7224999999999999, 'EA': np.float64(0.7554423247036344), 'EA_numeric_check': 0.755442324702669, 'QA': 0.6806249999993527}
+p0.20_e0.00 {'v_eff': 0.6400000000000001, 'EA': np.float64(0.72627416997969), 'EA_numeric_check': 0.726274169979608, 'QA': 0.6599999999988196}
+p0.30_e0.00 {'v_eff': 0.48999999999999994, 'EA': np.float64(0.6732411613907001), 'EA_numeric_check': 0.673241161390693, 'QA': 0.622499999999943}
+p0.00_e0.02 {'v_eff': 0.9216, 'EA': np.float64(0.8258348047707535), 'EA_numeric_check': 0.8258348047700939, 'QA': 0.7303999999996585}
+p0.00_e0.04 {'v_eff': 0.8464, 'EA': np.float64(0.7992475897981399), 'EA_numeric_check': 0.7992475897980589, 'QA': 0.7115999999999952}
+p0.00_e0.06 {'v_eff': 0.7744, 'EA': np.float64(0.7737917456754249), 'EA_numeric_check': 0.773791745675171, 'QA': 0.6935999999999798}
+p0.00_e0.08 {'v_eff': 0.7055999999999999, 'EA': np.float64(0.7494672724026081), 'EA_numeric_check': 0.7494672724022539, 'QA': 0.6763999999980705}
+p0.00_e0.10 {'v_eff': 0.6400000000000001, 'EA': np.float64(0.72627416997969), 'EA_numeric_check': 0.7262741699795977, 'QA': 0.6599999999988557}
+p0.05_e0.02 {'v_eff': 0.8317439999999999, 'EA': np.float64(0.794065911305605), 'EA_numeric_check': 0.7940659113055912, 'QA': 0.7079359999997085}
+EA p0.00_e0.00 mean=0.85058 ci95=0.00125 theory=0.85355
+QA p0.00_e0.00 mean=0.75000 ci95=0.00000 theory=0.75000
+EA p0.05_e0.00 mean=0.81640 ci95=0.00113 theory=0.81908
+QA p0.05_e0.00 mean=0.72562 ci95=0.00000 theory=0.72562
+EA p0.10_e0.00 mean=0.78398 ci95=0.00101 theory=0.78638
+QA p0.10_e0.00 mean=0.70250 ci95=0.00000 theory=0.70250
+EA p0.15_e0.00 mean=0.75330 ci95=0.00090 theory=0.75544
+QA p0.15_e0.00 mean=0.68062 ci95=0.00000 theory=0.68062
+EA p0.20_e0.00 mean=0.72438 ci95=0.00080 theory=0.72627
+QA p0.20_e0.00 mean=0.66000 ci95=0.00000 theory=0.66000
+EA p0.30_e0.00 mean=0.67179 ci95=0.00061 theory=0.67324
+QA p0.30_e0.00 mean=0.62250 ci95=0.00000 theory=0.62250
+EA p0.00_e0.02 mean=0.82310 ci95=0.00115 theory=0.82583
+QA p0.00_e0.02 mean=0.73040 ci95=0.00000 theory=0.73040
+EA p0.00_e0.04 mean=0.79674 ci95=0.00106 theory=0.79925
+QA p0.00_e0.04 mean=0.71160 ci95=0.00000 theory=0.71160
+EA p0.00_e0.06 mean=0.77150 ci95=0.00097 theory=0.77379
+QA p0.00_e0.06 mean=0.69360 ci95=0.00000 theory=0.69360
+EA p0.00_e0.08 mean=0.74738 ci95=0.00088 theory=0.74947
+QA p0.00_e0.08 mean=0.67640 ci95=0.00000 theory=0.67640
+EA p0.00_e0.10 mean=0.72438 ci95=0.00080 theory=0.72627
+QA p0.00_e0.10 mean=0.66000 ci95=0.00000 theory=0.66000
+EA p0.05_e0.02 mean=0.79160 ci95=0.00104 theory=0.79407
+QA p0.05_e0.02 mean=0.70794 ci95=0.00000 theory=0.70794
+training wall time 67.6 s; total 152.8 s
+PennyLane check (check_pennylane_noise.py, conda env jsac_tcp, PennyLane 0.45.1): {
+ "pennylane": "0.45.1",
+ "numpy": "2.5.1",
+ "device": "default.mixed",
+ "n_random_points": 400,
+ "convention": "DepolarizingChannel(3p/4), BitFlip(e), applied after RY",
+ "max_abs_err_werner_v_random": 3.0142555118573e-14,
+ "max_abs_err_product": 5.706546346573305e-14,
+ "max_abs_err_overall": 5.706546346573305e-14
+}

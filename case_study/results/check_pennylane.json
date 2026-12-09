@@ -1,0 +1,6 @@
+{
+ "pennylane": "0.45.1",
+ "actor_probs_max_abs_err": 3.3306690738754696e-16,
+ "actor_param_shift_max_abs_err": 2.220446049250313e-16,
+ "critic_expval_max_abs_err": 5.551115123125783e-16
+}
